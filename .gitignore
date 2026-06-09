@@ -1,0 +1,45 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual Environments (Local dependencies)
+.venv/
+venv/
+env/
+ENV/
+
+# Environment Variables & Secrets (Crucial to prevent API key leaks)
+.env
+.env.local
+.env.secret
+.secrets
+
+# Testing & Coverage
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# Packaging, Builds, and Distribution
+build/
+dist/
+*.egg-info/
+.eggs/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Local SQLite / Database Mocks
+*.db
+*.sqlite
+*.sqlite3
+state.vscdb
+
+# OS metadata
+.DS_Store
+Thumbs.db
+
+# Local Release Archives (Prevents committing final Gumroad ZIPs)
+*.zip

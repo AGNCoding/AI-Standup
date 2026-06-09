@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ai-standup"
+version = "1.0.0"
+description = "Automate daily standup updates locally from Git logs, IDE chats, and clipboard history."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+dependencies = [
+  "httpx>=0.27.0",
+  "google-generativeai>=0.4.0",
+  "pydantic-settings>=2.2.0",
+]
+
+[project.entry-points.console_scripts]
+ai-standup = "app.main:main"
